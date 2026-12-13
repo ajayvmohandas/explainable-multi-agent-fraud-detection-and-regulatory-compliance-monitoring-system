@@ -1,0 +1,1 @@
+{"approved_pdf_bytes": 2715, "bundle": "v002", "dashboard_read_p95_ms": 34.11530492012389, "event_count": 18, "replay_rows": 24, "reviewed_run": "3597c9fb-471d-44de-9966-20cc9cbee123", "shap_models": ["xgboost", "random_forest", "logistic_regression"]}

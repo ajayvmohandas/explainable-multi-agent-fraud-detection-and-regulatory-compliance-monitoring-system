@@ -1,0 +1,10 @@
+{
+  "api": {
+    "status": "ready",
+    "model_bundle": "v007"
+  },
+  "ui_status": 200,
+  "listed_evaluations": [
+    "v007"
+  ]
+}
